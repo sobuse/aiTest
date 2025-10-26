@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+<body>
+    <h1>Quiz Question</h1>
+    <form onsubmit="return handleFormSubmit(event)">
+        <p>What is the capital of France?</p>
+        <label>
+            <input type="radio" name="answer" value="a"> A) Berlin
+        </label><br>
+        <label>
+            <input type="radio" name="answer" value="b"> B) Madrid
+        </label><br>
+        <label>
+            <input type="radio" name="answer" value="c"> C) Paris
+        </label><br>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            const selectedAnswer = form.answer.value;
+            if (selectedAnswer === 'c') {
+                alert('Correct! Paris is the capital of France.');
+            } else {
+                alert('Incorrect. The correct answer is C) Paris.');
+            }
+        }
+    </script>
+</body>
+</html>

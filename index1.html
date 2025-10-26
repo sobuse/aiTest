@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f0f0f0;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: 100px 100px [five] 100px 100px;
+            grid-template-rows: [row1-start] 100px 100px 100px;
+            gap: 10px;
+            background: #fff;
+            padding: 10px;
+            border: 2px solid #333;
+        }
+        
+        .item {
+            background: #3498db;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .item-a {
+            grid-column-start: 2;
+            grid-column-end: five;
+            grid-row-start: row1-start;
+            grid-row-end: 3;
+            background: #e74c3c;
+        }
+        
+        .item-b {
+            background: #2ecc71;
+        }
+        
+        .item-c {
+            background: #f39c12;
+        }
+    </style>
+    <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <h1>CSS Grid Layout Example</h1>
+    <p>Item A spans from column 2 to the line named "five" and from row "row1-start" to row 3</p>
+    
+    <div class="container">
+        <div class="item item-a">Item A</div>
+        <div class="item item-b">Item B</div>
+        <div class="item item-c">Item C</div>
+        <div class="item">Item D</div>
+        <div class="item">Item E</div>
+    </div>
+
+    <i class="fa fa-car"></i>
+<i class="fa fa-car" style="font-size:100px"></i>
+<i class="fa fa-car" style="font-size:60px; color:red"></i>
+<i class="fa-solid fa-face-smile" style="font-size: 100px;"></i>
+</body>
+</html>
